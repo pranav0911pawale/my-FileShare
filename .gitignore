@@ -2,3 +2,4 @@ Frontend/CLAUDE_SHARE/node_modules/
 Frontend/CLAUDE_SHARE/dist/
 Backend/cloudshareapi/target/
 .env
+.idea/
