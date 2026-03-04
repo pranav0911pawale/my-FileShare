@@ -1,0 +1,12 @@
+import { CreditCard } from "lucide-react";
+const CreditsDisplay = ({ credits }) => {
+    return (
+        <div className="flex items-center gap-2 bg-blue-50 px-3 py-1.5 rounded-full text-blue-600">
+            <CreditCard size={16}/>
+            <span className="text-sm font-medium">{credits}</span>
+            <span className="text-xs"> Credits</span>
+        </div>
+    );
+}
+
+export default CreditsDisplay;
